@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>replit</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <h1>Dados de Informação do Doador</h1>
+      <header>Dados de Informações</header>
+      <form action="" method="POST" autocomplete="on">
+          <div id="label">
+          <p>
+              <label for="inome">Nome: </label>
+              <input type="text" name="nome" id="inome" required minlength="5" maxlength="30" size="10" placeholder="Digite seu nome" autocomplete="username">
+          </p>
+            </div>
+          <div id="label">
+            <p>
+            <label for="iusu">Usuário: </label>
+            <input type="text" name="usu" id="iusu" required minlength="5" maxlength="30" size="10" placeholder="nome do usuário" autocomplete="username">
+            </p>
+          </div>
+          <div id="label">
+            <p>
+              <label for="isen">Senha: </label>
+              <input type="password" name="sen" id="isen" required minlength="8" maxlength="20" size="8" placeholder="mínimo 8 letras" autocomplete="current-password">
+              </p>
+           </div>
+          <div id="label">
+            <p>
+                <label for="iemail">E-mail</label>
+                <input type="email" name="email" id="iemail" autocomplete="email" placeholder="email@.com" required>
+            </p>
+          </div>
+          <div id="label">
+            <p>
+                <label for="itel">Telefone</label>
+                <input type="tel" name="tel" id="itel" autocomplete="tel" pattern="^\(\d{2}\)\d{4,5}-\d{4}$" required placeholder="(xx)xxxx-xxxx">
+            </p>
+          <div id="label">
+            <label>Data de nascimento:</label>
+          <input type="date" name="data" id="data">
+          <label> Idade:</label>
+          <span id="idade"></span>
+        </div>
+        </div>
+          
+          <div id="label">
+            <p>
+              <label for="peso">Peso: </label>
+    <input type="number" name="peso" id="peso" placeholder="Peso"> Kg
+            </p>
+          </div>
+          <div id="label">
+            <p>
+            <label for="">Tipo Sanguíneo: </label>
+    <select name="tipos">
+      <option value="opcoes">Selecione</option>
+      <option value="aP">A+</option>
+      <option value="aN">A-</option>
+      <option value="bP">B+</option>
+      <option value="bN">B-</option>
+      <option value="oP">O+</option>
+      <option value="oN">O-</option>
+    </select>
+              </p>
+          </div>
+        <div id="label">
+          <p>
+          <label for="sexo">Sexo: </label>
+    <input type="radio" name="femino" id="femino">Feminino
+    <input type="radio" name="masculino" id="masculino">Masculino
+            </p>
+        </div>
+        <div id="label">
+          <p><label for="nDoc">Número do Documento: </label>
+    <input type="text" name="nDoc" id="nDoc" placeholder="Número do Documento">
+          </p>
+        </div>
+        <div id="label">
+          <p>
+            <label for=""><strong>Informações Adicionais:</strong></label><br>
+    <input type="checkbox" name="info" id="">Estar descansado (ter dormido pelo menos 6 horas nas últimas 24 horas)<br>
+    <input type="checkbox" name="info" id="">Estar alimentado, evitando alimentos gordurosos<br>
+    <input type="checkbox" name="info" id="">Não tem com anemia no teste realizado imediatamente antes da doação<br>
+    <input type="checkbox" name="info" id="">Não tem com hipertensão ou hipotensão arterial no momento da doação<br>
+    <input type="checkbox" name="info" id="">Não está com febre no dia da doação<br>
+    <input type="checkbox" name="info" id="">Não está com aumento ou diminuição dos batimentos cardíacos no momento da
+    doação<br>
+          </p>
+        </div>
+        <div id="label">
+          <p>
+            <label for=""><strong>Observações: </strong></label><br><textarea name="obs" id="obs" cols="40" rows="15"></textarea>
+          </p>
+        </div>
+        <!--- <div id="label"> 
+          <p>
+            
+          </p>
+        </div> -->
+    </form>
+        <button id="button2" type="submit">Enviar</button>
+            
+
+
+
+
+  
+  <script src="script.js"></script>
+
+  
+  <script src="https://replit.com/public/js/replit-badge-v2.js" theme="dark" position="bottom-right"></script>
+</body>
+
+</html>
